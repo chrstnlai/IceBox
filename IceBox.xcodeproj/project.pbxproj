@@ -1,0 +1,587 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AEF8970A30C610CF001D0906 /* IceBoxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8970930C610CF001D0906 /* IceBoxApp.swift */; };
+		AEF8970C30C610CF001D0906 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8970B30C610CF001D0906 /* ContentView.swift */; };
+		AEF8970E30C610D1001D0906 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF8970D30C610D1001D0906 /* Assets.xcassets */; };
+		AEF8971130C610D1001D0906 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF8971030C610D1001D0906 /* Preview Assets.xcassets */; };
+		AEF8971B30C610D1001D0906 /* IceBoxTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8971A30C610D1001D0906 /* IceBoxTests.swift */; };
+		AEF8972530C610D1001D0906 /* IceBoxUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8972430C610D1001D0906 /* IceBoxUITests.swift */; };
+		AEF8972730C610D1001D0906 /* IceBoxUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8972630C610D1001D0906 /* IceBoxUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AEF8971730C610D1001D0906 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AEF896FE30C610CF001D0906 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AEF8970530C610CF001D0906;
+			remoteInfo = IceBox;
+		};
+		AEF8972130C610D1001D0906 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AEF896FE30C610CF001D0906 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AEF8970530C610CF001D0906;
+			remoteInfo = IceBox;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AEF8970630C610CF001D0906 /* IceBox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IceBox.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AEF8970930C610CF001D0906 /* IceBoxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceBoxApp.swift; sourceTree = "<group>"; };
+		AEF8970B30C610CF001D0906 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AEF8970D30C610D1001D0906 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AEF8971030C610D1001D0906 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AEF8971630C610D1001D0906 /* IceBoxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IceBoxTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AEF8971A30C610D1001D0906 /* IceBoxTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceBoxTests.swift; sourceTree = "<group>"; };
+		AEF8972030C610D1001D0906 /* IceBoxUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IceBoxUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AEF8972430C610D1001D0906 /* IceBoxUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceBoxUITests.swift; sourceTree = "<group>"; };
+		AEF8972630C610D1001D0906 /* IceBoxUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceBoxUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AEF8970330C610CF001D0906 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF8971330C610D1001D0906 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF8971D30C610D1001D0906 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AEF896FD30C610CF001D0906 = {
+			isa = PBXGroup;
+			children = (
+				AEF8970830C610CF001D0906 /* IceBox */,
+				AEF8971930C610D1001D0906 /* IceBoxTests */,
+				AEF8972330C610D1001D0906 /* IceBoxUITests */,
+				AEF8970730C610CF001D0906 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AEF8970730C610CF001D0906 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AEF8970630C610CF001D0906 /* IceBox.app */,
+				AEF8971630C610D1001D0906 /* IceBoxTests.xctest */,
+				AEF8972030C610D1001D0906 /* IceBoxUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AEF8970830C610CF001D0906 /* IceBox */ = {
+			isa = PBXGroup;
+			children = (
+				AEF8970930C610CF001D0906 /* IceBoxApp.swift */,
+				AEF8970B30C610CF001D0906 /* ContentView.swift */,
+				AEF8970D30C610D1001D0906 /* Assets.xcassets */,
+				AEF8970F30C610D1001D0906 /* Preview Content */,
+			);
+			path = IceBox;
+			sourceTree = "<group>";
+		};
+		AEF8970F30C610D1001D0906 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				AEF8971030C610D1001D0906 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		AEF8971930C610D1001D0906 /* IceBoxTests */ = {
+			isa = PBXGroup;
+			children = (
+				AEF8971A30C610D1001D0906 /* IceBoxTests.swift */,
+			);
+			path = IceBoxTests;
+			sourceTree = "<group>";
+		};
+		AEF8972330C610D1001D0906 /* IceBoxUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AEF8972430C610D1001D0906 /* IceBoxUITests.swift */,
+				AEF8972630C610D1001D0906 /* IceBoxUITestsLaunchTests.swift */,
+			);
+			path = IceBoxUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AEF8970530C610CF001D0906 /* IceBox */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AEF8972A30C610D1001D0906 /* Build configuration list for PBXNativeTarget "IceBox" */;
+			buildPhases = (
+				AEF8970230C610CF001D0906 /* Sources */,
+				AEF8970330C610CF001D0906 /* Frameworks */,
+				AEF8970430C610CF001D0906 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IceBox;
+			productName = IceBox;
+			productReference = AEF8970630C610CF001D0906 /* IceBox.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AEF8971530C610D1001D0906 /* IceBoxTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AEF8972D30C610D1001D0906 /* Build configuration list for PBXNativeTarget "IceBoxTests" */;
+			buildPhases = (
+				AEF8971230C610D1001D0906 /* Sources */,
+				AEF8971330C610D1001D0906 /* Frameworks */,
+				AEF8971430C610D1001D0906 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AEF8971830C610D1001D0906 /* PBXTargetDependency */,
+			);
+			name = IceBoxTests;
+			productName = IceBoxTests;
+			productReference = AEF8971630C610D1001D0906 /* IceBoxTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AEF8971F30C610D1001D0906 /* IceBoxUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AEF8973030C610D1001D0906 /* Build configuration list for PBXNativeTarget "IceBoxUITests" */;
+			buildPhases = (
+				AEF8971C30C610D1001D0906 /* Sources */,
+				AEF8971D30C610D1001D0906 /* Frameworks */,
+				AEF8971E30C610D1001D0906 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AEF8972230C610D1001D0906 /* PBXTargetDependency */,
+			);
+			name = IceBoxUITests;
+			productName = IceBoxUITests;
+			productReference = AEF8972030C610D1001D0906 /* IceBoxUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AEF896FE30C610CF001D0906 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					AEF8970530C610CF001D0906 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					AEF8971530C610D1001D0906 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = AEF8970530C610CF001D0906;
+					};
+					AEF8971F30C610D1001D0906 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = AEF8970530C610CF001D0906;
+					};
+				};
+			};
+			buildConfigurationList = AEF8970130C610CF001D0906 /* Build configuration list for PBXProject "IceBox" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AEF896FD30C610CF001D0906;
+			productRefGroup = AEF8970730C610CF001D0906 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AEF8970530C610CF001D0906 /* IceBox */,
+				AEF8971530C610D1001D0906 /* IceBoxTests */,
+				AEF8971F30C610D1001D0906 /* IceBoxUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AEF8970430C610CF001D0906 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEF8971130C610D1001D0906 /* Preview Assets.xcassets in Resources */,
+				AEF8970E30C610D1001D0906 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF8971430C610D1001D0906 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF8971E30C610D1001D0906 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AEF8970230C610CF001D0906 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEF8970C30C610CF001D0906 /* ContentView.swift in Sources */,
+				AEF8970A30C610CF001D0906 /* IceBoxApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF8971230C610D1001D0906 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEF8971B30C610D1001D0906 /* IceBoxTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF8971C30C610D1001D0906 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEF8972730C610D1001D0906 /* IceBoxUITestsLaunchTests.swift in Sources */,
+				AEF8972530C610D1001D0906 /* IceBoxUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AEF8971830C610D1001D0906 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AEF8970530C610CF001D0906 /* IceBox */;
+			targetProxy = AEF8971730C610D1001D0906 /* PBXContainerItemProxy */;
+		};
+		AEF8972230C610D1001D0906 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AEF8970530C610CF001D0906 /* IceBox */;
+			targetProxy = AEF8972130C610D1001D0906 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AEF8972830C610D1001D0906 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AEF8972930C610D1001D0906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AEF8972B30C610D1001D0906 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"IceBox/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.IceBox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AEF8972C30C610D1001D0906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"IceBox/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.IceBox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AEF8972E30C610D1001D0906 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.IceBoxTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IceBox.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IceBox";
+			};
+			name = Debug;
+		};
+		AEF8972F30C610D1001D0906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.IceBoxTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IceBox.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IceBox";
+			};
+			name = Release;
+		};
+		AEF8973130C610D1001D0906 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.IceBoxUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IceBox;
+			};
+			name = Debug;
+		};
+		AEF8973230C610D1001D0906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.IceBoxUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IceBox;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AEF8970130C610CF001D0906 /* Build configuration list for PBXProject "IceBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEF8972830C610D1001D0906 /* Debug */,
+				AEF8972930C610D1001D0906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AEF8972A30C610D1001D0906 /* Build configuration list for PBXNativeTarget "IceBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEF8972B30C610D1001D0906 /* Debug */,
+				AEF8972C30C610D1001D0906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AEF8972D30C610D1001D0906 /* Build configuration list for PBXNativeTarget "IceBoxTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEF8972E30C610D1001D0906 /* Debug */,
+				AEF8972F30C610D1001D0906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AEF8973030C610D1001D0906 /* Build configuration list for PBXNativeTarget "IceBoxUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEF8973130C610D1001D0906 /* Debug */,
+				AEF8973230C610D1001D0906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AEF896FE30C610CF001D0906 /* Project object */;
+}
