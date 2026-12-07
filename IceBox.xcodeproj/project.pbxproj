@@ -9,6 +9,13 @@
 /* Begin PBXBuildFile section */
 		AEF8970A30C610CF001D0906 /* IceBoxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8970930C610CF001D0906 /* IceBoxApp.swift */; };
 		AEF8970C30C610CF001D0906 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8970B30C610CF001D0906 /* ContentView.swift */; };
+		AEF8980230C62000001D0906 /* GroceryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980130C62000001D0906 /* GroceryItem.swift */; };
+		AEF8980430C62000001D0906 /* GroceryFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980330C62000001D0906 /* GroceryFormView.swift */; };
+		AEF8980630C62000001D0906 /* FridgeDoorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980530C62000001D0906 /* FridgeDoorView.swift */; };
+		AEF8980830C62000001D0906 /* FridgeInteriorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980730C62000001D0906 /* FridgeInteriorView.swift */; };
+		AEF8980A30C62000001D0906 /* Household.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980930C62000001D0906 /* Household.swift */; };
+		AEF8980C30C62000001D0906 /* FridgeSharing.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980B30C62000001D0906 /* FridgeSharing.swift */; };
+		AEF8980E30C62000001D0906 /* ShareFridgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8980D30C62000001D0906 /* ShareFridgeView.swift */; };
 		AEF8970E30C610D1001D0906 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF8970D30C610D1001D0906 /* Assets.xcassets */; };
 		AEF8971130C610D1001D0906 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF8971030C610D1001D0906 /* Preview Assets.xcassets */; };
 		AEF8971B30C610D1001D0906 /* IceBoxTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF8971A30C610D1001D0906 /* IceBoxTests.swift */; };
@@ -37,6 +44,13 @@
 		AEF8970630C610CF001D0906 /* IceBox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IceBox.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AEF8970930C610CF001D0906 /* IceBoxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceBoxApp.swift; sourceTree = "<group>"; };
 		AEF8970B30C610CF001D0906 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AEF8980130C62000001D0906 /* GroceryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryItem.swift; sourceTree = "<group>"; };
+		AEF8980330C62000001D0906 /* GroceryFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryFormView.swift; sourceTree = "<group>"; };
+		AEF8980530C62000001D0906 /* FridgeDoorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeDoorView.swift; sourceTree = "<group>"; };
+		AEF8980730C62000001D0906 /* FridgeInteriorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeInteriorView.swift; sourceTree = "<group>"; };
+		AEF8980930C62000001D0906 /* Household.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Household.swift; sourceTree = "<group>"; };
+		AEF8980B30C62000001D0906 /* FridgeSharing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeSharing.swift; sourceTree = "<group>"; };
+		AEF8980D30C62000001D0906 /* ShareFridgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareFridgeView.swift; sourceTree = "<group>"; };
 		AEF8970D30C610D1001D0906 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AEF8971030C610D1001D0906 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		AEF8971630C610D1001D0906 /* IceBoxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IceBoxTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -96,6 +110,13 @@
 			children = (
 				AEF8970930C610CF001D0906 /* IceBoxApp.swift */,
 				AEF8970B30C610CF001D0906 /* ContentView.swift */,
+				AEF8980130C62000001D0906 /* GroceryItem.swift */,
+				AEF8980330C62000001D0906 /* GroceryFormView.swift */,
+				AEF8980530C62000001D0906 /* FridgeDoorView.swift */,
+				AEF8980730C62000001D0906 /* FridgeInteriorView.swift */,
+				AEF8980930C62000001D0906 /* Household.swift */,
+				AEF8980B30C62000001D0906 /* FridgeSharing.swift */,
+				AEF8980D30C62000001D0906 /* ShareFridgeView.swift */,
 				AEF8970D30C610D1001D0906 /* Assets.xcassets */,
 				AEF8970F30C610D1001D0906 /* Preview Content */,
 			);
@@ -258,6 +279,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				AEF8970C30C610CF001D0906 /* ContentView.swift in Sources */,
+				AEF8980230C62000001D0906 /* GroceryItem.swift in Sources */,
+				AEF8980430C62000001D0906 /* GroceryFormView.swift in Sources */,
+				AEF8980630C62000001D0906 /* FridgeDoorView.swift in Sources */,
+				AEF8980830C62000001D0906 /* FridgeInteriorView.swift in Sources */,
+				AEF8980A30C62000001D0906 /* Household.swift in Sources */,
+				AEF8980C30C62000001D0906 /* FridgeSharing.swift in Sources */,
+				AEF8980E30C62000001D0906 /* ShareFridgeView.swift in Sources */,
 				AEF8970A30C610CF001D0906 /* IceBoxApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -424,6 +452,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"IceBox/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IceBox/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -452,6 +481,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"IceBox/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IceBox/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
